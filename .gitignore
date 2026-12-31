@@ -1,0 +1,7 @@
+secrets.h
+.env
+build/
+node_modules/
+dist/
+firmware/libraries/*
+!firmware/libraries/ispa_protocol/
